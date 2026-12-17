@@ -1,0 +1,59 @@
+{
+  "schema_version": "4.0",
+  "slug": "asaas-franchise-royalty-tax-net-splitter",
+  "name": "Asaas Franchise Royalty & Tax Net Splitter",
+  "platform": "asaas",
+  "niche": "Asaas & Flapp Store (flappstore.asaas.com) • Franchise Royalty Compliance & Net Payout",
+  "pitch_summary": "Instantly calculate the exact net payout for franchisees after dynamic royalty splits, MDR fees, and mandatory federal tax withholdings (ISS/IRRF/CSLL), preventing costly compliance fines and cash-flow disputes in under 10 seconds.",
+  "price_display": "R$ 149,90/mês",
+  "actions": [
+    "calculate_net_franchise_payout",
+    "simulate_tax_withholding_impact",
+    "generate_compliance_report"
+  ],
+  "sample_payload": {
+    "gross_revenue": 15000.0,
+    "royalty_percentage": 6.5,
+    "mdr_fee": 0.039,
+    "iss_rate": 0.03,
+    "irrf_rate": 0.011,
+    "unit_count": 12
+  },
+  "scopes": [],
+  "payment_url": "https://www.cronorio.com.br/venture-studio/apps/asaas-franchise-royalty-tax-net-splitter/checkout.php?plan=Pro&amount=149.9&currency=brl",
+  "value_hook": "See your exact Net Franchisee Payout & Tax Liability in 10s – No Login, No API Key",
+  "aha_metric_label": "Lucro Líquido Real por Unidade (Líquido de Impostos & Royalties)",
+  "free_tier_limit": "5 simulações completas/dia",
+  "paywall_trigger": "Click 'Exportar Relatório Fiscal PDF' or 'Gerar PIX de Cobrança Ajustada' to unlock full compliance audit trail",
+  "pricing_anchor_roi": "R$ 149,90/mês saves R$ 12,000+ in potential tax fines and 15 hours/month of manual reconciliation per franchise network",
+  "faq_items": [
+    {
+      "question": "Como calcular o ISS e IRRF corretamente em royalties de franquia?",
+      "answer": "Nossa ferramenta aplica as alíquotas federais e municipais exatas sobre o valor bruto, descontando automaticamente as retenções obrigatórias antes de calcular o líquido final do franqueado, evitando multas da Receita Federal."
+    },
+    {
+      "question": "O que acontece se eu não separar as taxas de antecipação do royalty?",
+      "answer": "Misturar MDR e royalties pode gerar erro de base de cálculo para impostos. Nosso simulador isola cada componente, garantindo que o franqueado receba exatamente o valor líquido acordado no contrato, sem surpresas no fechamento."
+    },
+    {
+      "question": "Posso usar isso para franquias de serviço e de produto?",
+      "answer": "Sim. A lógica de split dinâmico adapta-se a ambos, mas é especialmente crítica para franquias de serviço onde retenções federais (IRRF/CSLL/PIS/COFINS) são obrigatórias na emissão da NFS-e."
+    }
+  ],
+  "seo_keywords": [
+    "calcular royalty franquia líquido de impostos",
+    "retenção federal franquia ISS IRRF",
+    "split de pagamento franquia Asaas",
+    "compliance fiscal franquias Brasil",
+    "quanto pagar de imposto em royalties de franquia"
+  ],
+  "whatsapp_share_text": "🚨 Atenção Franqueados e Franqueadoras! Você sabe exatamente quanto sobra no bolso após royalties, taxas de cartão e impostos federais? Teste seu cenário em 10s sem cadastro: [LINK] 📊 Descubra seu Lucro Líquido Real agora.",
+  "critic_score": 86,
+  "critic_axes": {
+    "urgent_pain_willingness_to_pay": 19,
+    "instant_aha_no_friction": 20,
+    "organic_seo_whatsapp_viral": 15,
+    "daily_weekly_retention": 12,
+    "low_marketplace_gatekeeping": 20
+  }
+}
